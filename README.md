@@ -157,11 +157,6 @@ A low cross-seed standard deviation (±0.02 RMSE) indicates the result is a real
   <img src="results/figures/reference_run/figure2_loss_curves.png" alt="Training and validation loss curves" width="620">
 </p>
 
-> [!NOTE]
-> **Parameter count — paper/code discrepancy.** The accompanying internship report (`docs/paper/`) lists 184,321 parameters for the default configuration. The notebook's own printed output, and `tests/test_model.py::test_default_config_parameter_count_matches_reference` in this repo, both confirm the correct figure is **57,131** for `d_token=64, n_blocks=2, n_heads=4`. The code is treated as ground truth here — this README and the config files use the verified number.
->
-> **Permutation-invariance claim.** The report states that shuffling input feature order gives identical predictions, "eliminating the need for positional encoding." That's true of the attention mechanism's token-sequence handling, but not of the model as a whole: the tokenizer learns an *independent* weight/bias pair per feature index, so shuffling raw input columns **does** change predictions — see `test_cls_output_invariant_to_token_sequence_order` (the real, verified property) vs. `test_raw_feature_column_permutation_changes_prediction` (the documented counter-case) in `tests/test_model.py`.
-
 ---
 
 ## 🏗 Architecture
