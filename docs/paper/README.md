@@ -1,6 +1,6 @@
 # Research report
 
-`FT-Transformer-Report.pdf` / `.docx` is the internship research report this repository is built
+`FT-Transformer-Report.pdf` / `.docx` is the research report this repository is built
 from: dataset analysis, full architectural derivation (with equations), design-decision
 rationale (Table 4.2), and the complete results section.
 
